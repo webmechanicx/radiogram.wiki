@@ -1,6 +1,6 @@
 # Welcome to the Radiogram wiki! Page
 
-
+![](http://www.bestadvice.co.uk/wp-content/uploads/2012/06/men-women-gender.jpg)
 obj =	{
 		name	: "form[fieldname][]", //RSForm RadioGroup - Input Button use to be in this form.
 		layout	: [ '<div><i class="fa fa-cc-paypal" style="color: #075884;"></i><span></span></div>',
