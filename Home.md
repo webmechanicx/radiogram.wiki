@@ -54,9 +54,13 @@ case:2 `Radiogram.expose(Class,obj)` has `passed CLASS as a selector` must be un
    <script src="Radiogram.js"></script>
    <script>Radiogram.expose(selector,obj);</script>
 ```
+
 ###Few Examples on Real Life!!! 
 
-![alt text](http://s29.postimg.org/pg2cab7vb/screenshots_ui.gif "radio button example")
+![Radio Button Styles](http://github.me.pn/imagesscreenshots-ui.gif)
+
+**Also Live Action:
+<a href="http://webmechanicx.github.io/radiogram/" target="_blank">Live Examples</a>
 
 
 
